@@ -4,7 +4,7 @@ Hideout - macOS encrypted sparsebundle controller + Tkinter UI
 Single-file prototype to create / mount / unmount an encrypted sparsebundle (Option 1).
 
 Usage:
-    python3 hideout_main.py
+    python3 main.py
 
 Notes / Requirements:
   - macOS only (uses `hdiutil`). The script will exit on non-mac platforms.
